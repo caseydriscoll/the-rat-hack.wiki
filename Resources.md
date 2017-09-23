@@ -23,4 +23,3 @@ http://publichlinguist.blogspot.com/2017/04/menopausal-rats-not-in-my-backyard.h
 - http://www.brianneknadeau.com/ward_1_update_controlling_the_rat_population_more_summer_events_announced
 - https://newrepublic.com/article/144392/america-verge-ratpocalypse
 - https://www.washingtonpost.com/local/dc-politics/a-downside-to-dcs-population-growth-the-growing-number-of-rats/2017/09/13/b17a68d2-93da-11e7-89fa-bb822a46da5b_story.html?utm_term=.c045d10177df
-- 
